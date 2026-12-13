@@ -124,3 +124,4 @@ The format is applied at save time, so set PNG, JPEG, or BMP before capturing. T
 Esa Snap is a product of Esa Software. Windows is a trademark of Microsoft Corporation. Screen capture behavior can differ across display drivers, DPI configurations, and application rendering modes, so verify results in your own environment.
 
 <!-- m:8e93b229af -->
+
